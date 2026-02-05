@@ -1,1 +1,1 @@
-# Portfolio-S-edn-kola
+# Portfolio-Stredni-Skola
